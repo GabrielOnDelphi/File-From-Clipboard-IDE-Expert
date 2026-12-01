@@ -1,4 +1,4 @@
-﻿package Expert_OpenFileFromClipboard;
+package Expert_OpenFileFromClipboard;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
